@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=imdeepthakkar&label=Profile%20views&color=f97316&style=flat" alt="imdeepthakkar" />
   <a href="https://imdeepthakkar.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-imdeepthakkar.github.io%2Fportfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-imdeepthakkar.github.io%2Fportfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-imdeepthakkar-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -31,38 +31,38 @@
 ### Tech Stack
 
 **Backend, APIs &amp; Data**  
-![Java](https://img.shields.io/badge/-Java-13161b?style=flat&logo=openjdk&logoColor=f97316)
-![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-13161b?style=flat&logo=springboot&logoColor=4ade80)
-![Python](https://img.shields.io/badge/-Python-13161b?style=flat&logo=python&logoColor=60a5fa)
-![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-13161b?style=flat&logo=apachekafka&logoColor=e2e8f0)
+![Java](https://custom-icon-badges.demolab.com/badge/-Java-13161b?style=flat&logo=openjdk&logoColor=f97316)
+![Spring Boot](https://custom-icon-badges.demolab.com/badge/-Spring%20Boot-13161b?style=flat&logo=springboot&logoColor=4ade80)
+![Python](https://custom-icon-badges.demolab.com/badge/-Python-13161b?style=flat&logo=python&logoColor=60a5fa)
+![Apache Kafka](https://custom-icon-badges.demolab.com/badge/-Apache%20Kafka-13161b?style=flat&logo=apachekafka&logoColor=e2e8f0)
 ![Oracle](https://custom-icon-badges.demolab.com/badge/-Oracle-13161b?style=flat&logo=database&logoColor=f87171)
 ![SQL Server](https://custom-icon-badges.demolab.com/badge/-SQL%20Server-13161b?style=flat&logo=database&logoColor=60a5fa)
-![Hibernate](https://img.shields.io/badge/-Hibernate-13161b?style=flat&logo=hibernate&logoColor=fbbf24)
+![Hibernate](https://custom-icon-badges.demolab.com/badge/-Hibernate-13161b?style=flat&logo=hibernate&logoColor=fbbf24)
 
 **AI-Augmented Engineering &amp; SDLC**  
-![Claude Code](https://img.shields.io/badge/-Claude%20Code-13161b?style=flat&logo=anthropic&logoColor=f97316)
-![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-13161b?style=flat&logo=modelcontextprotocol&logoColor=a78bfa)
-![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-13161b?style=flat&logo=githubcopilot&logoColor=e2e8f0)
+![Claude Code](https://custom-icon-badges.demolab.com/badge/-Claude%20Code-13161b?style=flat&logo=anthropic&logoColor=f97316)
+![MCP](https://custom-icon-badges.demolab.com/badge/-Model%20Context%20Protocol-13161b?style=flat&logo=modelcontextprotocol&logoColor=a78bfa)
+![GitHub Copilot](https://custom-icon-badges.demolab.com/badge/-GitHub%20Copilot-13161b?style=flat&logo=githubcopilot&logoColor=e2e8f0)
 ![Azure AI](https://custom-icon-badges.demolab.com/badge/-Azure%20AI-13161b?style=flat&logo=azure&logoColor=60a5fa)
 
 **Cloud, DevOps &amp; IaC**  
 ![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/-Azure-13161b?style=flat&logo=azure&logoColor=60a5fa)
 ![AWS](https://custom-icon-badges.demolab.com/badge/-AWS-13161b?style=flat&logo=aws&logoColor=fbbf24)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-13161b?style=flat&logo=kubernetes&logoColor=60a5fa)
-![Docker](https://img.shields.io/badge/-Docker-13161b?style=flat&logo=docker&logoColor=60a5fa)
-![Terraform](https://img.shields.io/badge/-Terraform-13161b?style=flat&logo=terraform&logoColor=a78bfa)
-![ArgoCD](https://img.shields.io/badge/-ArgoCD-13161b?style=flat&logo=argo&logoColor=f97316)
-![GitLab CI/CD](https://img.shields.io/badge/-GitLab%20CI%2FCD-13161b?style=flat&logo=gitlab&logoColor=f97316)
-![Jenkins](https://img.shields.io/badge/-Jenkins-13161b?style=flat&logo=jenkins&logoColor=f87171)
+![Kubernetes](https://custom-icon-badges.demolab.com/badge/-Kubernetes-13161b?style=flat&logo=kubernetes&logoColor=60a5fa)
+![Docker](https://custom-icon-badges.demolab.com/badge/-Docker-13161b?style=flat&logo=docker&logoColor=60a5fa)
+![Terraform](https://custom-icon-badges.demolab.com/badge/-Terraform-13161b?style=flat&logo=terraform&logoColor=a78bfa)
+![ArgoCD](https://custom-icon-badges.demolab.com/badge/-ArgoCD-13161b?style=flat&logo=argo&logoColor=f97316)
+![GitLab CI/CD](https://custom-icon-badges.demolab.com/badge/-GitLab%20CI%2FCD-13161b?style=flat&logo=gitlab&logoColor=f97316)
+![Jenkins](https://custom-icon-badges.demolab.com/badge/-Jenkins-13161b?style=flat&logo=jenkins&logoColor=f87171)
 
 **Observability, SRE &amp; Security**  
-![Dynatrace](https://img.shields.io/badge/-Dynatrace-13161b?style=flat&logo=dynatrace&logoColor=4ade80)
-![Splunk](https://img.shields.io/badge/-Splunk-13161b?style=flat&logo=splunk&logoColor=4ade80)
-![Prometheus](https://img.shields.io/badge/-Prometheus-13161b?style=flat&logo=prometheus&logoColor=f97316)
-![Grafana](https://img.shields.io/badge/-Grafana-13161b?style=flat&logo=grafana&logoColor=f97316)
-![ELK Stack](https://img.shields.io/badge/-ELK%20Stack-13161b?style=flat&logo=elastic&logoColor=fbbf24)
-![Vault](https://img.shields.io/badge/-HashiCorp%20Vault-13161b?style=flat&logo=vault&logoColor=fbbf24)
-![SonarQube](https://img.shields.io/badge/-SonarQube-13161b?style=flat&logo=sonar&logoColor=60a5fa)
+![Dynatrace](https://custom-icon-badges.demolab.com/badge/-Dynatrace-13161b?style=flat&logo=dynatrace&logoColor=4ade80)
+![Splunk](https://custom-icon-badges.demolab.com/badge/-Splunk-13161b?style=flat&logo=splunk&logoColor=4ade80)
+![Prometheus](https://custom-icon-badges.demolab.com/badge/-Prometheus-13161b?style=flat&logo=prometheus&logoColor=f97316)
+![Grafana](https://custom-icon-badges.demolab.com/badge/-Grafana-13161b?style=flat&logo=grafana&logoColor=f97316)
+![ELK Stack](https://custom-icon-badges.demolab.com/badge/-ELK%20Stack-13161b?style=flat&logo=elastic&logoColor=fbbf24)
+![Vault](https://custom-icon-badges.demolab.com/badge/-HashiCorp%20Vault-13161b?style=flat&logo=vault&logoColor=fbbf24)
+![SonarQube](https://custom-icon-badges.demolab.com/badge/-SonarQube-13161b?style=flat&logo=sonar&logoColor=60a5fa)
 
 ---
 
@@ -90,12 +90,12 @@
 
 <p align="left">
   <a href="https://imdeepthakkar.github.io/portfolio/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://custom-icon-badges.demolab.com/badge/Portfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/imdeepthakkar" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://custom-icon-badges.demolab.com/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
