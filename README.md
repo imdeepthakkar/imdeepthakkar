@@ -7,7 +7,7 @@
     <img src="https://img.shields.io/badge/Portfolio-imdeepthakkar.github.io%2Fportfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-imdeepthakkar-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-imdeepthakkar-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -35,19 +35,19 @@
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-13161b?style=flat&logo=springboot&logoColor=4ade80)
 ![Python](https://img.shields.io/badge/-Python-13161b?style=flat&logo=python&logoColor=60a5fa)
 ![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-13161b?style=flat&logo=apachekafka&logoColor=e2e8f0)
-![Oracle](https://img.shields.io/badge/-Oracle-13161b?style=flat&logo=oracle&logoColor=f87171)
-![SQL Server](https://img.shields.io/badge/-SQL%20Server-13161b?style=flat&logo=microsoftsqlserver&logoColor=60a5fa)
+![Oracle](https://custom-icon-badges.demolab.com/badge/-Oracle-13161b?style=flat&logo=database&logoColor=f87171)
+![SQL Server](https://custom-icon-badges.demolab.com/badge/-SQL%20Server-13161b?style=flat&logo=database&logoColor=60a5fa)
 ![Hibernate](https://img.shields.io/badge/-Hibernate-13161b?style=flat&logo=hibernate&logoColor=fbbf24)
 
 **AI-Augmented Engineering &amp; SDLC**  
 ![Claude Code](https://img.shields.io/badge/-Claude%20Code-13161b?style=flat&logo=anthropic&logoColor=f97316)
-![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-13161b?style=flat&logoColor=a78bfa)
+![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-13161b?style=flat&logo=modelcontextprotocol&logoColor=a78bfa)
 ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-13161b?style=flat&logo=githubcopilot&logoColor=e2e8f0)
-![Azure AI](https://img.shields.io/badge/-Azure%20AI-13161b?style=flat&logo=microsoftazure&logoColor=60a5fa)
+![Azure AI](https://custom-icon-badges.demolab.com/badge/-Azure%20AI-13161b?style=flat&logo=azure&logoColor=60a5fa)
 
 **Cloud, DevOps &amp; IaC**  
-![Microsoft Azure](https://img.shields.io/badge/-Azure-13161b?style=flat&logo=microsoftazure&logoColor=60a5fa)
-![AWS](https://img.shields.io/badge/-AWS-13161b?style=flat&logo=amazonaws&logoColor=fbbf24)
+![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/-Azure-13161b?style=flat&logo=azure&logoColor=60a5fa)
+![AWS](https://custom-icon-badges.demolab.com/badge/-AWS-13161b?style=flat&logo=aws&logoColor=fbbf24)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-13161b?style=flat&logo=kubernetes&logoColor=60a5fa)
 ![Docker](https://img.shields.io/badge/-Docker-13161b?style=flat&logo=docker&logoColor=60a5fa)
 ![Terraform](https://img.shields.io/badge/-Terraform-13161b?style=flat&logo=terraform&logoColor=a78bfa)
@@ -62,7 +62,7 @@
 ![Grafana](https://img.shields.io/badge/-Grafana-13161b?style=flat&logo=grafana&logoColor=f97316)
 ![ELK Stack](https://img.shields.io/badge/-ELK%20Stack-13161b?style=flat&logo=elastic&logoColor=fbbf24)
 ![Vault](https://img.shields.io/badge/-HashiCorp%20Vault-13161b?style=flat&logo=vault&logoColor=fbbf24)
-![SonarQube](https://img.shields.io/badge/-SonarQube-13161b?style=flat&logo=sonarqube&logoColor=60a5fa)
+![SonarQube](https://img.shields.io/badge/-SonarQube-13161b?style=flat&logo=sonar&logoColor=60a5fa)
 
 ---
 
@@ -93,7 +93,7 @@
     <img src="https://img.shields.io/badge/Portfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/imdeepthakkar" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
