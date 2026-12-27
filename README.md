@@ -1,51 +1,101 @@
 <h1 align="center">Hi 👋, I'm Deep Thakkar</h1>
-<h3 align="center">Senior Java and FileNet Developer</h3>
+<h3 align="center">Technical Lead &amp; Solution Architect · Copenhagen, Denmark</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=imdeepthakkar&label=Profile%20views&color=0e75b6&style=flat" alt="imdeepthakkar" />
+  <img src="https://komarev.com/ghpvc/?username=imdeepthakkar&label=Profile%20views&color=f97316&style=flat" alt="imdeepthakkar" />
+  <a href="https://imdeepthakkar.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-imdeepthakkar.github.io%2Fportfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-imdeepthakkar-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&color=38BDF8&width=650&lines=Certified+IBM+FileNet+Developer"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&pause=1200&center=true&vCenter=true&color=F97316&width=720&lines=Technical+Lead+%26+Solution+Architect;Cloud-Native+Java+%7C+ISO+20022+Payments;AI-Augmented+SDLC+%7C+Claude+Code+%26+MCP;Azure+Solutions+Architect+Expert" alt="Typing SVG" />
 </p>
 
+---
 
-- 🔭 I’m currently working on **enterprise-grade backend solutions in Java and IBM FileNet**
-- 🌱 I’m currently learning **AWS, DevOps, and Cloud Architecture**
-- 👯 I’m looking to collaborate on **Spring Boot & Microservices Projects**
-- 💬 Ask me about **Java, Spring Boot, FileNet, REST APIs**
-- 📫 Reach me at my **[LinkedIn](https://linkedin.com/in/imdeepthakkar)**
+### About Me
+
+- 🏛️ **16+ years** designing and modernizing enterprise systems across **Banking, Financial Services, Insurance, Oil &amp; Gas, and Real Estate**
+- 💳 Primary technical advisor for **Mastercard Payment Services** in Copenhagen — architecting **Java / Spring Boot** microservices for **1M+ transactions/month**, **ISO 20022** compliance, and **99.99% SLA** governance
+- 🤖 Pioneer in **AI-augmented software engineering** using **Claude Code** and **Model Context Protocol (MCP)** to automate SDLC workflows, debugging, and context engineering
+- ☁️ **Microsoft Azure Solutions Architect Expert** focused on Kubernetes, Terraform IaC (**60% provisioning reduction**), DevSecOps, and SRE observability
+- 👥 Mentor &amp; advisor leading **Architecture Review Boards**, coaching **15+ engineers** across cross-functional squads, and aligning C-level stakeholders with technical roadmaps
+- 🌐 Live portfolio: **[imdeepthakkar.github.io/portfolio](https://imdeepthakkar.github.io/portfolio/)**
 
 ---
 
-### 🧰 Tech Stack:
+### Tech Stack
 
-![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=java)
-![Spring Boot](https://img.shields.io/badge/-SpringBoot-333333?style=flat&logo=spring-boot)
-![IBM FileNet](https://img.shields.io/badge/ibm-filenet?style=flat&logo=IBM+FileNet)
-![Microservices](https://img.shields.io/badge/-Microservices-333333?style=flat&logo=microservices)
-![REST APIs](https://img.shields.io/badge/-REST%20APIs-333333?style=flat&logo=postman)
-![AWS](https://img.shields.io/badge/-AWS-333333?style=flat&logo=amazonaws)
-![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=docker)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-333333?style=flat&logo=kubernetes)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-333333?style=flat&logo=github)
+**Backend, APIs &amp; Data**  
+![Java](https://img.shields.io/badge/-Java-13161b?style=flat&logo=openjdk&logoColor=f97316)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-13161b?style=flat&logo=springboot&logoColor=4ade80)
+![Python](https://img.shields.io/badge/-Python-13161b?style=flat&logo=python&logoColor=60a5fa)
+![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-13161b?style=flat&logo=apachekafka&logoColor=e2e8f0)
+![Oracle](https://img.shields.io/badge/-Oracle-13161b?style=flat&logo=oracle&logoColor=f87171)
+![SQL Server](https://img.shields.io/badge/-SQL%20Server-13161b?style=flat&logo=microsoftsqlserver&logoColor=60a5fa)
+![Hibernate](https://img.shields.io/badge/-Hibernate-13161b?style=flat&logo=hibernate&logoColor=fbbf24)
+
+**AI-Augmented Engineering &amp; SDLC**  
+![Claude Code](https://img.shields.io/badge/-Claude%20Code-13161b?style=flat&logo=anthropic&logoColor=f97316)
+![MCP](https://img.shields.io/badge/-Model%20Context%20Protocol-13161b?style=flat&logoColor=a78bfa)
+![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-13161b?style=flat&logo=githubcopilot&logoColor=e2e8f0)
+![Azure AI](https://img.shields.io/badge/-Azure%20AI-13161b?style=flat&logo=microsoftazure&logoColor=60a5fa)
+
+**Cloud, DevOps &amp; IaC**  
+![Microsoft Azure](https://img.shields.io/badge/-Azure-13161b?style=flat&logo=microsoftazure&logoColor=60a5fa)
+![AWS](https://img.shields.io/badge/-AWS-13161b?style=flat&logo=amazonaws&logoColor=fbbf24)
+![Kubernetes](https://img.shields.io/badge/-Kubernetes-13161b?style=flat&logo=kubernetes&logoColor=60a5fa)
+![Docker](https://img.shields.io/badge/-Docker-13161b?style=flat&logo=docker&logoColor=60a5fa)
+![Terraform](https://img.shields.io/badge/-Terraform-13161b?style=flat&logo=terraform&logoColor=a78bfa)
+![ArgoCD](https://img.shields.io/badge/-ArgoCD-13161b?style=flat&logo=argo&logoColor=f97316)
+![GitLab CI/CD](https://img.shields.io/badge/-GitLab%20CI%2FCD-13161b?style=flat&logo=gitlab&logoColor=f97316)
+![Jenkins](https://img.shields.io/badge/-Jenkins-13161b?style=flat&logo=jenkins&logoColor=f87171)
+
+**Observability, SRE &amp; Security**  
+![Dynatrace](https://img.shields.io/badge/-Dynatrace-13161b?style=flat&logo=dynatrace&logoColor=4ade80)
+![Splunk](https://img.shields.io/badge/-Splunk-13161b?style=flat&logo=splunk&logoColor=4ade80)
+![Prometheus](https://img.shields.io/badge/-Prometheus-13161b?style=flat&logo=prometheus&logoColor=f97316)
+![Grafana](https://img.shields.io/badge/-Grafana-13161b?style=flat&logo=grafana&logoColor=f97316)
+![ELK Stack](https://img.shields.io/badge/-ELK%20Stack-13161b?style=flat&logo=elastic&logoColor=fbbf24)
+![Vault](https://img.shields.io/badge/-HashiCorp%20Vault-13161b?style=flat&logo=vault&logoColor=fbbf24)
+![SonarQube](https://img.shields.io/badge/-SonarQube-13161b?style=flat&logo=sonarqube&logoColor=60a5fa)
 
 ---
 
-### 📊 GitHub Metrics:
+### Certifications
+
+- **Anthropic Claude Certified Associate - Foundations (CCAO-F)**
+- **Microsoft Certified: GitHub Copilot (GH-300)**
+- **Microsoft Certified: Azure Solutions Architect Expert**
+- **Microsoft Certified: Azure AI Engineer Associate**
+- **Microsoft Certified: Azure AI Transformation Leader**
+- **Oracle Certified Java Programmer**
+- **Professional Scrum Master I (PSM I)**
+- **Lean Six Sigma Green Belt**
+- **IBM FileNet P8 Suite / IBM Cloud Certified**
+
+---
+
+### 📊 GitHub Metrics
 
 ![GitHub Metrics](github-metrics.svg)
 
 ---
 
-### 🤝 Connect with me:
+### 🤝 Connect
 
 <p align="left">
+  <a href="https://imdeepthakkar.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-f97316?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
   <a href="https://linkedin.com/in/imdeepthakkar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/imdeepthakkar" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
